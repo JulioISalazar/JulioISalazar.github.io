@@ -1,17 +1,24 @@
 [
   {
+    "objectID": "writing.html",
+    "href": "writing.html",
+    "title": "Writing",
+    "section": "",
+    "text": "You can find some of my writing spread across the following sites: Medium, Substack and Academia."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Julio Salazar",
     "section": "",
-    "text": "I work at the intersection of artificial intelligence, philosophy and media"
+    "text": "I work at the intersection of artificial intelligence, philosophy and media.\nHere you can find some useful personal links: LinkedIn, Medium, Substack, GitHub and Academia."
   },
   {
     "objectID": "index.html#ai-mathematics-complex-systems-philosophy",
     "href": "index.html#ai-mathematics-complex-systems-philosophy",
     "title": "Julio Salazar",
     "section": "",
-    "text": "I work at the intersection of artificial intelligence, philosophy and media"
+    "text": "I work at the intersection of artificial intelligence, philosophy and media.\nHere you can find some useful personal links: LinkedIn, Medium, Substack, GitHub and Academia."
   },
   {
     "objectID": "index.html#selected-work",
@@ -456,6 +463,6 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "I am a philosopher, mathematician and AI researcher working as a media and data governance professional. Here you can find some research I’ve done and stuff I’ve built in both English and Spanish. Most of this website is still under construction."
   }
 ]
